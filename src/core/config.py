@@ -5,7 +5,7 @@ load_dotenv()
 
 class Settings:
     def __init__(self):
-        self.GEMINI_API_KEY: str = self._get_required_env("GEMINI_API_KEY")
+        self.OPENAI_API_KEY: str = self._get_required_env("OPENAI_API_KEY")
         self.QDRANT_URL: str = self._get_required_env("QDRANT_URL")
         self.QDRANT_API_KEY: str = self._get_required_env("QDRANT_API_KEY")
         self.NEON_DB_URL: str = self._get_required_env("NEON_DB_URL")
